@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hogwarts Sorting Hat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="stars-bg">
+
+  <header>
+    <img src="images/hogwarts.png" alt="Hogwarts Crest" class="crest">
+    <h1>The Sorting Hat Awaits...</h1>
+  </header>
+
+  <main>
+    <form id="sortingForm">
+      <div class="question">
+        <h2>What trait do you value most?</h2>
+        <label><input type="radio" name="q1" value="gryffindor"> Bravery</label>
+        <label><input type="radio" name="q1" value="ravenclaw"> Intelligence</label>
+        <label><input type="radio" name="q1" value="hufflepuff"> Loyalty</label>
+        <label><input type="radio" name="q1" value="slytherin"> Ambition</label>
+      </div>
+
+      <div class="question">
+        <h2>What is your greatest fear?</h2>
+        <label><input type="radio" name="q2" value="gryffindor"> Failure</label>
+        <label><input type="radio" name="q2" value="ravenclaw"> Mediocrity</label>
+        <label><input type="radio" name="q2" value="hufflepuff"> Being Alone</label>
+        <label><input type="radio" name="q2" value="slytherin"> Powerlessness</label>
+      </div>
+
+      <div class="question">
+        <h2>Which magical creature would you adopt?</h2>
+        <label><input type="radio" name="q3" value="gryffindor"> Hippogriff</label>
+        <label><input type="radio" name="q3" value="ravenclaw"> Phoenix</label>
+        <label><input type="radio" name="q3" value="hufflepuff"> Niffler</label>
+        <label><input type="radio" name="q3" value="slytherin"> Basilisk</label>
+      </div>
+
+      <button type="submit" class="submit-btn">Reveal My House</button>
+    </form>
+
+    <button id="muteBtn" class="mute-btn">🔇 Music</button>
+    <audio id="bgMusic" src="sounds/music.mp3" loop></audio>
+  </main>
+
+  <footer>
+    <p>All magic courtesy of Hogwarts School of Witchcraft and Wizardry</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

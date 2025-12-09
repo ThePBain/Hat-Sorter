@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: "Cinzel", serif;
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.stars-bg {
+  background: url("images/stars.gif") repeat;
+  animation: starScroll 40s linear infinite;
+  min-height: 100vh;
+}
+
+@keyframes starScroll {
+  from { background-position: 0 0; }
+  to { background-position: -2000px 2000px; }
+}
+
+header {
+  padding-top: 20px;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 {
+  text-shadow: 3px 3px 10px black;
+}
+
+.crest {
+  width: 180px;
+  transition: transform .4s ease;
+}
+
+.crest:hover {
+  transform: scale(1.1) rotate(-2deg);
+}
+
+main {
+  background: rgba(0, 0, 0, 0.75);
+  padding: 25px;
+  border-radius: 14px;
+  width: 75%;
+  max-width: 700px;
+  margin: 30px auto;
+  box-shadow: 0 0 25px 5px rgba(255, 255, 255, 0.2);
+  animation: fadeIn 2s ease-in-out;
+}
+
+.question {
+  margin: 30px 0;
+  padding: 15px;
+  border: 2px solid gold;
+  border-radius: 12px;
+  transition: .4s;
+}
+
+.question:hover {
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 0 12px gold;
+}
+
+label {
+  display: block;
+  cursor: pointer;
+  padding: 7px;
+  transition: .2s;
+}
+
+label:hover {
+  background: rgba(255,255,255,0.15);
+  border-radius: 6px;
+}
+
+.submit-btn, .mute-btn {
+  padding: 12px 34px;
+  margin-top: 15px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: linear-gradient(45deg, gold, orange);
+  color: #000;
+  box-shadow: 0 0 15px gold;
+  transition: .25s;
+}
+
+.submit-btn:hover, .mute-btn:hover {
+  letter-spacing: 1px;
+  box-shadow: 0 0 25px orange;
+}
+
+footer {
+  margin: 20px 0;
+}
+
+#resultBody {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.result-container {
+  background: rgba(0,0,0,0.75);
+  padding: 30px;
+  border-radius: 14px;
+  animation: fadeIn 2s ease-in-out;
+  max-width: 600px;
+  width: 80%;
+  border: 3px solid gold;
+  box-shadow: 0 0 25px gold;
+}
+
+.gryffindor-bg { background: #7f0909; }
+.ravenclaw-bg { background: #0e1a40; }
+.hufflepuff-bg { background: #ecb939; color: #111; }
+.slytherin-bg { background: #1a472a; }
+
+.house-logo {
+  width: 260px;
+  margin: 20px auto;
+  display: block;
+  transition: .5s;
+}
+
+.house-logo:hover {
+  transform: scale(1.15) rotate(2deg);
+  filter: drop-shadow(0 0 25px white);
+}
